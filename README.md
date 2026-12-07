@@ -163,8 +163,8 @@
          width="32" height="32" alt="OldTowns">
   </a>
 
-  <a href="https://serialblog1.top/">
-    <img src="https://www.google.com/s2/favicons?domain=serialblog1.top&sz=64"
+  <a href="https://serialblog2.top/">
+    <img src="https://www.google.com/s2/favicons?domain=serialblog2.top&sz=64"
          width="32" height="32" alt="SerialBlog">
   </a>
 
