@@ -12,7 +12,7 @@
         <tbody>
           <tr>
             <td align="center">CMliu(LF)</td>
-            <td align="center"><a href="https://firefly-late.pages.dev/login">🪰</a></td>
+            <td align="center"><a href="firefly">🪰</a></td>
           </tr>
           <tr>
             <td align="center">CMliu(SB)</td>
@@ -20,7 +20,7 @@
           </tr>
           <tr>
             <td align="center">BPB</td>
-            <td align="center"><a href="https://z9622kzvb3-ddddi0i.aliairlord.workers.dev/wSBLMtTUPxqWNdbl/panel">💦</a></td>
+            <td align="center"><a href="bpb">💦</a></td>
           </tr>
         </tbody>
       </table>
