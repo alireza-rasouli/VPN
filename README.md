@@ -109,7 +109,7 @@
   
   * https://raw.githubusercontent.com/AzadNetCH/Clash/main/AzadNet.txt#(AzadNet.t.me)
 
-  * https://raw.githubusercontent.com/mfuu/v2ray/master/v2ray
+  * https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub
 
   * https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list_raw.txt
 
@@ -127,7 +127,7 @@
 
   * https://raw.githubusercontent.com/HakurouKen/free-node/main/public
 
-  * https://raw.githubusercontent.com/lagzian/SS-Collector/main/SS/VM_Trinity.txt
+  * https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/mixed/vless.b64
 
   * https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt
 
@@ -151,7 +151,7 @@
 
 * https://raw.githubusercontent.com/ewecrow78-gif/whitelist1/main/list.txt
 
-* https://raw.githubusercontent.com/AyhanMansur/ayhan-meli-shecan/refs/heads/main/sub.txt
+* https://raw.githubusercontent.com/AyhanMansur/ayhan-meli-shecan/refs/heads/main/configs.txt
 
 </details>
 
