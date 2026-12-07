@@ -164,7 +164,7 @@
   </a>
 
   <a href="https://serialblog2.top/">
-    <img src="https://serialblog2.top/wp-content/uploads/2026/03/serialblog.png&sz=64"
+    <img src="https://serialblog2.top/wp-content/uploads/2026/03/serialblog.png"
          width="32" height="32" alt="SerialBlog">
   </a>
 
