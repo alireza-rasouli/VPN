@@ -133,7 +133,7 @@
 
   * https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/mixed_iran.txt
 
-  * https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Sub1.txt
+  * https://raw.githubusercontent.com/HosseinKoofi/GO_V2rayCollector/main/mixed_iran.txt
 
   * https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/refs/heads/main/mix/sub.html
 
