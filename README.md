@@ -153,6 +153,8 @@
 
 * https://raw.githubusercontent.com/AyhanMansur/ayhan-meli-shecan/refs/heads/main/configs.txt
 
+* https://raw.githubusercontent.com/ndsphonemy/proxy-sub/refs/heads/main/speed.txt
+
 </details>
 
 <p align="center"> ════════════════════════════════════════════════ </p>
